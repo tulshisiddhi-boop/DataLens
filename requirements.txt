@@ -1,0 +1,22 @@
+
+# DataLens - Project Dependencies
+
+# Data manipulation and numerical computing
+pandas>=2.2.0
+numpy>=1.26.0
+
+# Data visualization
+matplotlib>=3.8.0
+seaborn>=0.13.0
+
+# Statistical analysis
+scipy>=1.12.0
+
+# Machine learning and data preprocessing
+scikit-learn>=1.4.0
+
+# Excel file support
+openpyxl>=3.1.0
+
+# Interactive data exploration
+jupyter>=1.0.0
